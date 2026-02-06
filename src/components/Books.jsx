@@ -11,7 +11,7 @@ const handleDelete = async (bookId) => {
 
   try{
 
-    const response = await fetch(`http://localhost:3000/books/${bookId}` , 
+    const response = await fetch(`https://be-4-assignment1-nine-alpha.vercel.app/books/${bookId}` , 
       {method: "DELETE"},
     );
 
